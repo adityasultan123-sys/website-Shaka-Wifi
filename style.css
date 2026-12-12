@@ -488,7 +488,7 @@ ul li a:hover {
     }
 
     ul li a {
-        font-size: 14px;
+        font-size: 15px;
     }
 
     .search {
@@ -511,8 +511,16 @@ ul li a:hover {
     }
 
     .content .par {
-        font-size: 14px;
-        letter-spacing: 0.4px;
+        font-size: 16px;
+        letter-spacing: 0.3px;
+    }
+
+    .form input {
+        font-size: 16px;
+    }
+
+    .form .link {
+        font-size: 16px;
     }
 
     .form {
@@ -531,11 +539,11 @@ ul li a:hover {
     }
 
     ul li a {
-        font-size: 13px;
+        font-size: 14px;
     }
 
     .content h1 {
-        font-size: 29px;
+        font-size: 30px;
     }
 
     .icons {
