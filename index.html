@@ -3,22 +3,24 @@
 <head>
     <title>Shaka Net</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=6">
 </head>
-<body>
-    <div class="main">
+<body id="top">
+    <header class="site-header">
         <div class="navbar">
             <div class="icon">
-                <h2 class="logo">Shaka<span>Net</h2>
+                <a class="logo-link" href="#top" aria-label="Kembali ke atas">
+                    <h2 class="logo">Shaka<span>Net</span></h2>
+                </a>
             </div>
 
             <div class="menu">
                 <ul>
-                    <li><a href="#">Produk</a></li>
-                    <li><a href="#">Paket</a></li>
-                    <li><a href="#">Promo</a></li>
-                    <li><a href="#">Bantuan</a></li>
-                    <li><a href="#">Kontak</a></li>
+                    <li><a href="#produk">Produk</a></li>
+                    <li><a href="#paket">Paket</a></li>
+                    <li><a href="#promo">Promo</a></li>
+                    <li><a href="#bantuan">Bantuan</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
                 </ul>
             </div>
 
@@ -28,33 +30,136 @@
             </div>
 
         </div>
-        <div class="div content">
+    </header>
+    <div class="main">
+        <div class="content">
             <h1> Mari Nikmasi Jaringan Simetris &<br> Unlimited Tanpa FUP! <br> Hanya di<span> #ShakaNet</span> <br></h1>
             <p class="par">Nikmati streaming 4K, gaming kompetitif, dan work from home tanpa lag <br> dengan jaringan fiber optik 100% simetris dari ShakaNet.<br></p>
             <button class="cn"><a href="#">Langganan Sekarang</a></button>
-
-            <div class="form">
-                <h2>Login Here</h2>
-                <input type="email" name="email" placeholder="Enter Email Here">
-                <input type="password" name="" placeholder="Enter Password Here">
-                <button class="btnn"><a href="#">Login</a></button>
-
-                <p class="link">Don't have an account<br>
-                <a href="#">Sign up </a>here</a></p>
-                <p class="liw">log in with</p>
-
-                <div class="icons">
-                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
-                    <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
-                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
-                    <a href="#"><ion-icon name="logo-google"></ion-icon></a>
-                    <a href="#"><ion-icon name="logo-skype"></ion-icon></a>
-                </div>
-           </div>
-            </div>
-        </div>
         </div>
     </div>
+        <section class="package-section" id="paket">
+            <div class="package-container">
+                <div class="package-tabs">
+                    <button type="button" class="package-tab active" data-package-category="all">Semua Paket</button>
+                    <button type="button" class="package-tab" data-package-category="rumah">Untuk Rumah</button>
+                    <button type="button" class="package-tab" data-package-category="bisnis">Untuk Bisnis</button>
+                    <button type="button" class="package-tab" data-package-category="gaming">Gaming</button>
+                </div>
+                <div class="package-grid">
+                    <article class="package-card" data-category="rumah gaming">
+                        <div class="package-cover">
+                            <span class="package-speed">150 <small>Mbps</small></span>
+                            <span class="package-badge">Paket Rumah</span>
+                        </div>
+                        <div class="package-info">
+                            <h3>Velo</h3>
+                            <p class="old-speed">150 Mbps <strong>300 Mbps</strong></p>
+                            <p class="package-price">Rp 315.000 <small>/ bulan</small></p>
+                            <p class="package-tax">Harga belum termasuk PPN 11%</p>
+                            <a class="package-order" href="#pesan-velo">Langganan Sekarang</a>
+                            <a class="package-chat" href="https://wa.me/6285520750192" target="_blank">Chat Sales</a>
+                        </div>
+                    </article>
+                    <article class="package-card" data-category="rumah bisnis">
+                        <div class="package-cover">
+                            <span class="package-speed">300 <small>Mbps</small></span>
+                            <span class="package-badge">Paket Keluarga</span>
+                        </div>
+                        <div class="package-info">
+                            <h3>Nexus</h3>
+                            <p class="old-speed">300 Mbps <strong>400 Mbps</strong></p>
+                            <p class="package-price">Rp 365.000 <small>/ bulan</small></p>
+                            <p class="package-tax">Harga belum termasuk PPN 11%</p>
+                            <a class="package-order" href="#pesan-nexus">Langganan Sekarang</a>
+                            <a class="package-chat" href="https://wa.me/6285520750192" target="_blank">Chat Sales</a>
+                        </div>
+                    </article>
+                    <article class="package-card" data-category="rumah gaming bisnis">
+                        <div class="package-cover">
+                            <span class="package-speed">500 <small>Mbps</small></span>
+                            <span class="package-badge">Paket Ultimate</span>
+                        </div>
+                        <div class="package-info">
+                            <h3>Prime</h3>
+                            <p class="old-speed">500 Mbps</p>
+                            <p class="package-price">Rp 565.000 <small>/ bulan</small></p>
+                            <p class="package-tax">Harga belum termasuk PPN 11%</p>
+                            <a class="package-order" href="#pesan-prime">Langganan Sekarang</a>
+                            <a class="package-chat" href="https://wa.me/6285520750192" target="_blank">Chat Sales</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="nav-section" id="produk">
+            <div class="nav-section-inner">
+                <h2><span>Produk</span></h2>
+                <p class="nav-section-description">Pilih layanan internet yang paling sesuai dengan kebutuhan rumah atau bisnis Anda.</p>
+                <div class="nav-section-grid nav-section-products">
+                    <article class="menu-card">
+                        <div class="menu-card-image"><span>150</span></div>
+                        <h3>Internet Rumah</h3>
+                        <p>Rp315.000 / bulan</p>
+                    </article>
+                    <article class="menu-card">
+                        <div class="menu-card-image"><span>300</span></div>
+                        <h3>Internet Bisnis</h3>
+                        <p>Rp365.000 / bulan</p>
+                    </article>
+                    <article class="menu-card">
+                        <div class="menu-card-image"><span>500</span></div>
+                        <h3>Paket Gaming</h3>
+                        <p>Rp565.000 / bulan</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="nav-section" id="promo">
+            <div class="nav-section-inner">
+                <h2>Promo</h2>
+                <p class="nav-section-description">Nikmati penawaran khusus untuk pelanggan baru dan pembayaran tahunan.</p>
+                <div class="nav-section-grid">
+                    <article><h3>Pelanggan Baru</h3><p>Gratis pemasangan untuk pelanggan baru.</p></article>
+                    <article><h3>Paket Keluarga</h3><p>Hematan hingga 20% untuk paket pilihan.</p></article>
+                    <article><h3>Bayar Tahunan</h3><p>Dapatkan gratis satu bulan layanan.</p></article>
+                </div>
+            </div>
+        </section>
+        <section class="nav-section" id="bantuan">
+            <div class="nav-section-inner">
+                <h2>Bantuan</h2>
+                <div class="nav-section-grid">
+                    <article><h3>FAQ</h3><p>Jawaban untuk pertanyaan umum pelanggan.</p></article>
+                    <article><h3>Panduan Pemasangan</h3><p>Petunjuk aktifasi layanan ShakaNet.</p></article>
+                    <article><h3>Lapor Gangguan</h3><p>Laporkan kendala jaringan dengan cepat.</p></article>
+                </div>
+            </div>
+        </section>
+        <section class="nav-section" id="kontak">
+            <div class="nav-section-inner">
+                <h2><span>Kontak</span> Kami</h2>
+                <p class="nav-section-description">Pilih nomor yang sesuai untuk menghubungi ShakaNet.</p>
+                <div class="contact-layout">
+                    <article class="contact-card">
+                        <h3>Telepon Utama</h3>
+                        <p>023564979765</p>
+                        <a href="tel:023564979765">Telepon Sekarang</a>
+                    </article>
+                    <article class="contact-card">
+                        <h3>Sales</h3>
+                        <p>01221356898456</p>
+                        <a href="tel:01221356898456">Hubungi Sales</a>
+                    </article>
+                    <article class="contact-card">
+                        <h3>Komplain Pelanggan</h3>
+                        <p>0236598986524</p>
+                        <a href="tel:0236598986524">Hubungi Layanan Komplain</a>
+                    </article>
+                </div>
+            </div>
+        </section>
     <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+    <script src="script.js?v=2"></script>
 </body>
 </html>
